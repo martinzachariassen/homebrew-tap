@@ -1,8 +1,8 @@
 class DomeneshopMcp < Formula
   desc "MCP server for the Domeneshop API: domains, DNS, forwards and invoices"
   homepage "https://github.com/martinzachariassen/domeneshop-mcp"
-  url "https://registry.npmjs.org/domeneshop-mcp/-/domeneshop-mcp-2.0.9.tgz"
-  sha256 "64780706ff15d7905d4881994d00f0e8b4522aa7be999c5a4ab9c0c1271ae6f7"
+  url "https://registry.npmjs.org/domeneshop-mcp/-/domeneshop-mcp-2.0.10.tgz"
+  sha256 "e465ded8963c70cb33baa0cf3e353793dc84d360e0ddff18a23784bb4164d47f"
   license "MIT"
 
   depends_on "node"
