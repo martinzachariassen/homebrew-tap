@@ -1,0 +1,26 @@
+name: Formula problem
+description: Installing, upgrading or uninstalling a formula from this tap fails
+labels: [bug]
+body:
+  - type: input
+    id: formula
+    attributes:
+      label: Formula
+      placeholder: domeneshop-mcp
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Command and output
+      description: The command you ran and everything it printed. Remove any API tokens or secrets first.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Output of `brew config`
+      render: shell
+    validations:
+      required: true
