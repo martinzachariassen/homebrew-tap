@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bug or feature request for domeneshop-mcp
+    url: https://github.com/martinzachariassen/domeneshop-mcp/issues/new/choose
+    about: Anything about how the server itself behaves belongs in its own repository.
