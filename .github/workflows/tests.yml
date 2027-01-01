@@ -24,7 +24,7 @@ jobs:
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
-        uses: Homebrew/actions/setup-homebrew@3d2e7cbe36ee0f57b6c53c886b8e7a3cdaf26de8 # main
+        uses: Homebrew/actions/setup-homebrew@7cd5f286fe2cc98357930c0e4d294b1e0239d472 # main
 
       - run: brew test-bot --only-cleanup-before
 
