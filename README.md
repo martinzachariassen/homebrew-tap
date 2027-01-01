@@ -8,8 +8,9 @@
 brew install martinzachariassen/tap/domeneshop-mcp
 ```
 
-To use the short names instead, run `brew tap martinzachariassen/tap` once, then
-`brew install <formula>`.
+Use the full name the first time: it adds this tap and tells Homebrew to trust that
+one formula, which [Homebrew requires](https://docs.brew.sh/Tap-Trust) for taps that
+are not its own. After that, the short name works, as in `brew upgrade domeneshop-mcp`.
 
 ## Formulae
 
